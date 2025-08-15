@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn Programming</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- CodeMirror – optional but handy for an in‑browser editor -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/javascript/javascript.min.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Programming Learner</h1>
+    <nav>
+      <ul>
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#exercises">Exercises</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1️⃣ Intro -->
+  <section id="intro" class="section">
+    <h2>Welcome!</h2>
+    <p>Start your programming journey with bite‑size lessons, instant feedback, and hands‑on coding right in your browser.</p>
+  </section>
+
+  <!-- 2️⃣ Topics -->
+  <section id="topics" class="section">
+    <h2>Topics</h2>
+    <article>
+      <h3>JavaScript Basics</h3>
+      <ul class="lesson-list">
+        <li><strong>Lesson 1:</strong> Variables & Data Types</li>
+        <li><strong>Lesson 2:</strong> Conditionals & Loops</li>
+        <li><strong>Lesson 3:</strong> Functions & Scope</li>
+        <li><strong>Lesson 4:</strong> Objects & Arrays</li>
+      </ul>
+    </article>
+
+    <!-- You can add more topics (e.g., Python, CSS, HTML) as needed -->
+  </section>
+
+  <!-- 3️⃣ Exercises -->
+  <section id="exercises" class="section">
+    <h2>Interactive Exercises</h2>
+
+    <p>Try the following snippets. They’ll run instantly below the editor.</p>
+
+    <div class="exercise">
+      <h3>Exercise 1: Sum of Two Numbers</h3>
+      <pre id="code-1" class="code-sample">// Write a function to add two numbers
+function add(a, b) {
+  /* YOUR CODE HERE */
+  return a + b;  // Example
+}
+console.log(add(3, 4));
+</pre>
+      <button class="run-btn" data-target="code-1">Run</button>
+      <pre class="output" id="out-1"></pre>
+    </div>
+
+    <div class="exercise">
+      <h3>Exercise 2: Fibonacci Sequence</h3>
+      <pre id="code-2" class="code-sample">// Generate the first 10 Fibonacci numbers
+function fibonacci(n) {
+  /* YOUR CODE HERE */
+}
+console.log(fibonacci(10));
+</pre>
+      <button class="run-btn" data-target="code-2">Run</button>
+      <pre class="output" id="out-2"></pre>
+    </div>
+
+    <!-- Add as many exercises as you like -->
+  </section>
+
+  <!-- 4️⃣ Resources -->
+  <section id="resources" class="section">
+    <h2>Further Resources</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+      <li><a href="https://freecodecamp.org/" target="_blank">freeCodeCamp</a></li>
+      <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+      <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+    </ul>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Programming Learner – <a href="https://github.com/yourusername/programming-learner">Open Source</a></p>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/exercises.js"></script>
+</body>
+</html>
